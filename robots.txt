@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vanaestheticwaxing.github.io/sitemap.xml
